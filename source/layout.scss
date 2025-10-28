@@ -1,0 +1,33 @@
+@use "cores" as c;
+@use "config/reset";
+
+body {
+    font-family: c.$font;
+    background-image: url(c.$bg-image);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center; // Centraliza a imagem
+    background-attachment: fixed;
+    color: c.$text;
+    text-align: center;
+  }
+
+header {
+  padding: 20px;
+  background-color: rgba(96, 189, 231, 0.9);
+  color: c.$white;
+
+  img {
+    width: 100px; height: 100px; border-radius: 50%;
+  }
+
+  h1, h2 { margin-top: 8px; }
+}
+
+.instagram {
+  display: flex; align-items: center; justify-content: center;
+  gap: 5px; margin-top: 5px;
+
+  i { font-size: 18px; color: c.$white; }
+  a { color: c.$white; font-weight: 700; }
+}

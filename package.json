@@ -1,0 +1,24 @@
+{
+  "name": "ana-site-site---copia",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass source/main.scss build/main.css --watch",
+    "build:sass": "sass source/main.scss build/main.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marloonbf/site_nutreanabetariz.s.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/marloonbf/site_nutreanabetariz.s/issues"
+  },
+  "homepage": "https://github.com/marloonbf/site_nutreanabetariz.s#readme",
+  "description": "",
+  "devDependencies": {
+    "sass": "^1.93.2"
+  }
+}

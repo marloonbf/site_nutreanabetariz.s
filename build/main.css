@@ -1,0 +1,158 @@
+@charset "UTF-8";
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background-image: url("../IMG/pexels-enginakyurt-1435904.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  color: #222;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  background-color: rgba(96, 189, 231, 0.9);
+  color: #fff;
+}
+header img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+header h1, header h2 {
+  margin-top: 8px;
+}
+
+.instagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 5px;
+}
+.instagram i {
+  font-size: 18px;
+  color: #fff;
+}
+.instagram a {
+  color: #fff;
+  font-weight: 700;
+}
+
+.pacotes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.pacote {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  /* Efeito de destaque ao passar o mouse */
+}
+.pacote:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+.pacote {
+  /* Imagem da logo centralizada e bonita */
+}
+.pacote img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 15px auto;
+  background-color: #fff;
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.pacote h3 {
+  background-color: #60bde7;
+  padding: 10px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+.pacote ul {
+  padding: 0;
+  text-align: left;
+  margin: 0 0 20px 0;
+}
+.pacote li {
+  margin: 10px 0;
+  position: relative;
+  line-height: 1.4;
+  font-size: 15px;
+}
+.pacote li::before {
+  content: "•";
+  position: absolute;
+  left: -15px;
+  color: #60bde7;
+  font-weight: bold;
+}
+.pacote .preco {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 20px 0;
+}
+.pacote a {
+  background-color: #60bde7;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  display: inline-block;
+  transition: background 0.2s ease;
+}
+.pacote a:hover {
+  background-color: #4ea1cf;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+  .pacotes {
+    flex-direction: column;
+    align-items: center;
+  }
+  .pacote {
+    width: 90%;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */
